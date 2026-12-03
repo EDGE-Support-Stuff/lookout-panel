@@ -10,10 +10,11 @@ Served by GitHub Pages at a fixed address the template sites load:
 
 ## Why this repo is public
 
-This file is already public. Every visitor to a Lookout template site downloads it (before this
-repo it was uploaded to Squarespace as `/s/lookout-panel-XXXX.js`). It holds no keys, passwords or
-customer data. GitHub Pages on this org's free plan needs a public repo, so only the built file
-lives here. The source, tests and internal notes stay in the private working folder.
+This file was already public. It was previously hosted at
+`https://edge-lookout.squarespace.com/s/lookout-panel-hc8j.js` (a public Squarespace file link),
+and every visitor to a Lookout template site downloads it. It holds no keys, passwords or customer
+data. GitHub Pages on this org's plan needs a public repo, so only the built file lives here. The
+source, tests and notes are in the private repo `EDGE-Support-Stuff/lookout-configurator`.
 
 ## Releasing a new build
 

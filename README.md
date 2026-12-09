@@ -23,3 +23,11 @@ source, tests and notes are in the private repo `EDGE-Support-Stuff/lookout-conf
 3. Pages updates in about a minute; browsers may keep the old copy for up to 10 minutes.
 
 No Squarespace change is needed for a release. The template sites keep the same script line.
+
+## Third-party file: heic-to.js
+
+`heic-to.js` is the unmodified browser build (`dist/iife/heic-to.js`) of
+[heic-to](https://github.com/hoppergee/heic-to) 1.6.7, which wraps libheif 1.23.7. It is licensed under
+the GNU LGPL 3.0; see `heic-to.LICENSE`. The panel loads it only when a customer picks an iPhone HEIC
+photo, to turn it into a JPEG in their browser. Copy a new version from the source repo's `vendor/`
+folder only when heic-to is updated.

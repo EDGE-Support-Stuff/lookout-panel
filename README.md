@@ -1,8 +1,8 @@
 # Lookout website designer panel
 
 The built `lookout-panel.js` for the EDGE Lookout website designer: the "Design your site" panel
-that runs on the Lookout template sites (Halo, and later Double Down Next and Asphalt) and hands
-the customer's choices to the Website Request form on the Master Template site.
+that runs on the Lookout template sites (Halo, Double Down and Asphalt) and hands
+the customer's choices to the Website Request form on each template.
 
 Served by GitHub Pages at a fixed address the template sites load:
 
@@ -18,7 +18,7 @@ source, tests and notes are in the private repo `EDGE-Support-Stuff/lookout-conf
 
 ## Releasing a new build
 
-1. Build: `esbuild panel.js --minify --outfile=dist/lookout-panel.js` in the working folder.
+1. Build: `node build.mjs dist/lookout-panel.js` in the source repo.
 2. Copy it over `lookout-panel.js` here, commit, push to `main`.
 3. Pages updates in about a minute; browsers may keep the old copy for up to 10 minutes.
 

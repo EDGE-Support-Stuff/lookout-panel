@@ -24,6 +24,17 @@ source, tests and notes are in the private repo `EDGE-Support-Stuff/lookout-conf
 
 No Squarespace change is needed for a release. The template sites keep the same script line.
 
+## Banner videos: videos/
+
+Free clips from Pexels (Pexels license: free to use, no credit needed), offered in the designer for a template whose
+banner is a video (Asphalt). Each is cut to a loop of 12 seconds or less with no sound:
+
+- `pexels-<id>.mp4`: 1080p, the file the site builder uploads to the banner.
+- `pexels-<id>-720.mp4`: a small copy the designer plays as the preview.
+- `pexels-<id>.jpg` and `thumbs/pexels-<id>.jpg`: a still and the picker tile.
+
+The clip pages are `https://www.pexels.com/video/<id>/`.
+
 ## Third-party file: heic-to.js
 
 `heic-to.js` is the unmodified browser build (`dist/iife/heic-to.js`) of
